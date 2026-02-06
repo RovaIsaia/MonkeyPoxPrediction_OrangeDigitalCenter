@@ -1,0 +1,67 @@
+{
+    "model_type": "XGBoost",
+    "creation_date": "2026-02-05 10:16:47",
+    "features": [
+        "Systemic Illness",
+        "Rectal Pain",
+        "Sore Throat",
+        "Penile Oedema",
+        "Oral Lesions",
+        "Solitary Lesion",
+        "Swollen Tonsils",
+        "HIV Infection",
+        "Sexually Transmitted Infection"
+    ],
+    "best_params": {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "max_depth": 7,
+        "n_estimators": 100,
+        "subsample": 0.8
+    },
+    "performance": {
+        "accuracy": 0.6862,
+        "precision": 0.6825899932080598,
+        "recall": 0.947517284726587,
+        "f1_score": 0.7935254638768259,
+        "roc_auc": 0.6947967424020843
+    },
+    "feature_importance": [
+        {
+            "Feature": "HIV Infection",
+            "Importance": 0.48574361205101013
+        },
+        {
+            "Feature": "Systemic Illness",
+            "Importance": 0.20148791372776031
+        },
+        {
+            "Feature": "Rectal Pain",
+            "Importance": 0.19752508401870728
+        },
+        {
+            "Feature": "Sexually Transmitted Infection",
+            "Importance": 0.05842502415180206
+        },
+        {
+            "Feature": "Sore Throat",
+            "Importance": 0.01339916791766882
+        },
+        {
+            "Feature": "Penile Oedema",
+            "Importance": 0.012751963920891285
+        },
+        {
+            "Feature": "Oral Lesions",
+            "Importance": 0.012624520808458328
+        },
+        {
+            "Feature": "Solitary Lesion",
+            "Importance": 0.01012253575026989
+        },
+        {
+            "Feature": "Swollen Tonsils",
+            "Importance": 0.007920176722109318
+        }
+    ]
+}
